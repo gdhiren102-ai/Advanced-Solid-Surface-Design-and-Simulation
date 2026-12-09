@@ -1,10 +1,15 @@
 # Experiment 05 – Shape design – blended transition component
 
-**Software:** 3DEXPERIENCE CATIA Part Design / Shape Design
-
 ## Aim
 
 To model a component with a circular base and a smoothly changing upper profile using shape-design techniques.
+
+## Software Required
+
+- Dassault Systèmes 3DEXPERIENCE platform
+- CATIA Sketcher
+- CATIA Shape Design / surface modeling tools
+- CATIA Part Design
 
 ## Procedure
 
