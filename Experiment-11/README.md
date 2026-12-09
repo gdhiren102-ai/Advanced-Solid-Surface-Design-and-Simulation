@@ -1,10 +1,15 @@
 # Experiment 11 – Static structural analysis – cantilever beam
 
-**Software:** 3DEXPERIENCE SIMULIA
-
 ## Aim
 
 To study the von Mises stress distribution of a cantilever beam under a prescribed load using SIMULIA.
+
+## Software Required
+
+- Dassault Systèmes 3DEXPERIENCE platform
+- CATIA Part Design (beam geometry)
+- SIMULIA structural analysis and finite element meshing tools
+- SIMULIA Physics Results Explorer
 
 ## Procedure
 
