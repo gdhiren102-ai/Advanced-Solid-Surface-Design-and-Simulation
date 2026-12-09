@@ -1,10 +1,15 @@
 # Experiment 10 – Static structural analysis – simply supported beam
 
-**Software:** 3DEXPERIENCE SIMULIA
-
 ## Aim
 
 To study the von Mises stress distribution of a simply supported beam using SIMULIA static structural analysis.
+
+## Software Required
+
+- Dassault Systèmes 3DEXPERIENCE platform
+- CATIA Part Design (beam geometry)
+- SIMULIA structural analysis and finite element meshing tools
+- SIMULIA Physics Results Explorer
 
 ## Procedure
 
