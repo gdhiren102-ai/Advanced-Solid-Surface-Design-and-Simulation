@@ -1,10 +1,14 @@
 # Experiment 03 – Advanced part design – stepped shaft with threaded end
 
-**Software:** 3DEXPERIENCE CATIA Part Design / Shape Design
-
 ## Aim
 
 To model a stepped shaft incorporating a flat face, transverse hole and threaded end.
+
+## Software Required
+
+- Dassault Systèmes 3DEXPERIENCE platform
+- CATIA Sketcher
+- CATIA Part Design
 
 ## Procedure
 
