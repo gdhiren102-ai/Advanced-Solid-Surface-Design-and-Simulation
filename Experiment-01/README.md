@@ -1,10 +1,14 @@
 # Experiment 01 – Basic solid modeling – bracket with through hole
 
-**Software:** 3DEXPERIENCE CATIA Part Design / Shape Design
-
 ## Aim
 
 To create a solid bracket with a rounded end, circular through hole and rectangular recess using CATIA Part Design.
+
+## Software Required
+
+- Dassault Systèmes 3DEXPERIENCE platform
+- CATIA Sketcher
+- CATIA Part Design
 
 ## Procedure
 
