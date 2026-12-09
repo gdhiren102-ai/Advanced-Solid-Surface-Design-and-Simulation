@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Model_3dxml xmlns="http://www.3ds.com/xsd/3DXML" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Header>
+    <SchemaVersion>4.3</SchemaVersion>
+    <Title>PRODUCT</Title>
+    <Author>sec_tancam29</Author>
+    <Generator>Dassault Systemes V6</Generator>
+    <Created>2026-12-09</Created>
+  </Header>
+  <ProductStructure root="4" xmlns:_3DShape="http://www.3ds.com/xsd/3DXML/PRODUCT/3DShape" xsi:schemaLocation="http://www.3ds.com/xsd/3DXML/PRODUCT/3DShape 3DShape.xsd ">
+    <Reference3D xsi:type="Reference3DType" id="4" name="prd-R1132101532169-01480890">
+      <C_created>1796789272</C_created>
+      <C_modified>1796789273</C_modified>
+      <PLM_ExternalID>prd-R1132101532169-01480890</PLM_ExternalID>
+      <V_Name>cantiliver beam</V_Name>
+      <V_nature>2</V_nature>
+      <V_version>A</V_version>
+      <V_maturity>IN_WORK</V_maturity>
+    </Reference3D>
+    <ReferenceRep xsi:type="_3DShape:_AddedPrefix_3DShape" id="6" name="3sh-R1132101532169-01418374" format="UVR" associatedFile="urn:3DXML:3sh-R1132101532169-01418374_2_e6de1b6d_2158_6b18d48a_16b8e.3DRep" version="1.0">
+      <C_created>1796789272</C_created>
+      <C_modified>1796789273</C_modified>
+      <PLM_ExternalID>3sh-R1132101532169-01418374</PLM_ExternalID>
+      <V_discipline>Design</V_discipline>
+      <V_Name>3D Shape01418374</V_Name>
+      <V_nature>2</V_nature>
+      <V_version>A</V_version>
+      <V_maturity>IN_WORK</V_maturity>
+    </ReferenceRep>
+    <InstanceRep xsi:type="InstanceRepType" id="5" name="3sh-R1132101532169-01418374.1">
+      <C_created>1796789272</C_created>
+      <C_modified>1796789272</C_modified>
+      <PLM_ExternalID>3sh-R1132101532169-01418374.1</PLM_ExternalID>
+      <V_nature>2</V_nature>
+      <IsAggregatedBy>4</IsAggregatedBy>
+      <IsInstanceOf>6</IsInstanceOf>
+    </InstanceRep>
+  </ProductStructure>
+</Model_3dxml>
