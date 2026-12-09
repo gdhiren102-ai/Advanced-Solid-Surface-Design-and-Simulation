@@ -1,10 +1,14 @@
 # Experiment 08 – Assembly design – Geneva indexing mechanism
 
-**Software:** 3DEXPERIENCE CATIA Assembly Design
-
 ## Aim
 
 To assemble the slotted Geneva wheel, driving disc and supporting components in CATIA Assembly Design.
+
+## Software Required
+
+- Dassault Systèmes 3DEXPERIENCE platform
+- CATIA Part Design (component preparation)
+- CATIA Assembly Design
 
 ## Procedure
 
