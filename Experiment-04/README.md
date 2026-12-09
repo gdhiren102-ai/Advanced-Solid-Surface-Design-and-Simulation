@@ -1,10 +1,14 @@
 # Experiment 04 – Profile-based solid modeling – rectangular frame and curved profile
 
-**Software:** 3DEXPERIENCE CATIA Part Design / Shape Design
-
 ## Aim
 
 To create a rectangular frame and a curved internal profile using sketch-based solid modeling.
+
+## Software Required
+
+- Dassault Systèmes 3DEXPERIENCE platform
+- CATIA Sketcher
+- CATIA Part Design
 
 ## Procedure
 
