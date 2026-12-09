@@ -1,10 +1,15 @@
 # Experiment 07 – Surface modeling – helical drill geometry
 
-**Software:** 3DEXPERIENCE CATIA Part Design / Shape Design
-
 ## Aim
 
 To model a drill-like component with a cylindrical shank and helical flute geometry.
+
+## Software Required
+
+- Dassault Systèmes 3DEXPERIENCE platform
+- CATIA Sketcher
+- CATIA Shape Design / surface modeling tools
+- CATIA Part Design
 
 ## Procedure
 
