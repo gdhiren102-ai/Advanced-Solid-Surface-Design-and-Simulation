@@ -1,10 +1,15 @@
 # Experiment 06 – Surface modeling – circular dish with central hub
 
-**Software:** 3DEXPERIENCE CATIA Part Design / Shape Design
-
 ## Aim
 
 To create an axisymmetric dish-shaped component with a raised outer rim and central hub.
+
+## Software Required
+
+- Dassault Systèmes 3DEXPERIENCE platform
+- CATIA Sketcher
+- CATIA Shape Design / surface modeling tools
+- CATIA Part Design
 
 ## Procedure
 
