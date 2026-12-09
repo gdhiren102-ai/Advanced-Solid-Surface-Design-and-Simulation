@@ -1,10 +1,14 @@
 # Experiment 09 – Assembly design – cylindrical roller assembly
 
-**Software:** 3DEXPERIENCE CATIA Assembly Design
-
 ## Aim
 
 To assemble a cylindrical roller with coaxial end components and shaft features.
+
+## Software Required
+
+- Dassault Systèmes 3DEXPERIENCE platform
+- CATIA Part Design (component preparation)
+- CATIA Assembly Design
 
 ## Procedure
 
